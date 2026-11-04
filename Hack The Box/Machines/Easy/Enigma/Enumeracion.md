@@ -309,6 +309,7 @@ mysql> select * from zz_users;
 john --wordlist=/usr/share/wordlists/rockyou.txt hashes.txt
 
 # Respuesta
+bestfriends (?)
 ```
 
  
